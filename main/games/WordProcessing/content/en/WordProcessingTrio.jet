@@ -4,6 +4,1839 @@
    "buckets": [
     {
      "answers": [
+      "Kirkland & Ellis",
+      "Latham & Watkins",
+      "Jacoby & Meyers",
+      "Morgan & Morgan",
+      "King & Spalding",
+      "Isaacs & Isaacs",
+      "Bird & Bird",
+      "Kim & Chang"
+     ],
+     "bucketTitle": "Law Firm",
+     "shorthand": "Law Firm"
+    },
+    {
+     "answers": [
+      "Brooks & Dunn",
+      "Big & Rich",
+      "Homer & Jethro",
+      "Rusty & Doug",
+      "Jim & Jesse",
+      "Dan & Shay",
+      "Maddie & Tae"
+     ],
+     "bucketTitle": "Country Music Act",
+     "shorthand": "Country Music Act"
+    },
+    {
+     "answers": [
+      "Marks & Spencer",
+      "Barnes & Noble",
+      "Dolce & Gabbana",
+      "Abercrombie & Fitch",
+      "Rag & Bone",
+      "H&M",
+      "Seven & I"
+     ],
+     "bucketTitle": "Retailer",
+     "shorthand": "Retailer"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "116711"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "LBJ",
+      "JFK",
+      "DDE",
+      "GHWB",
+      "GWB",
+      "FDR",
+      "BHO"
+     ],
+     "bucketTitle": "Presidential Initials",
+     "shorthand": "President"
+    },
+    {
+     "answers": [
+      "CAT",
+      "PET",
+      "EEG",
+      "EKG",
+      "MRI",
+      "ENT",
+      "CPR",
+      "IBS"
+     ],
+     "bucketTitle": "Medical Abbreviation",
+     "shorthand": "Medical"
+    },
+    {
+     "answers": [
+      "ELO",
+      "NWA",
+      "MIA",
+      "YES",
+      "OMD",
+      "INXS",
+      "U2"
+     ],
+     "bucketTitle": "Famous Musical Act",
+     "shorthand": "Musical Act"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "116840"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Homelander",
+      "Starlight",
+      "The Deep",
+      "A-Train",
+      "Stormfront",
+      "Queen Maeve",
+      "Mesmer",
+      "Soldier Boy"
+     ],
+     "bucketTitle": "[i]The Boys[/i] Character",
+     "shorthand": "The Boys"
+    },
+    {
+     "answers": [
+      "Starfire",
+      "Raven",
+      "Robin",
+      "Beast Boy",
+      "Cyborg",
+      "Brother Blood",
+      "Birdarang",
+      "Gizmo"
+     ],
+     "bucketTitle": "[i]Teen Titans Go![/i] Character",
+     "shorthand": "Teen Titans Go!"
+    },
+    {
+     "answers": [
+      "Phoenix",
+      "Angel",
+      "Iceman",
+      "Beast",
+      "Storm",
+      "Colossus",
+      "Jean Grey",
+      "Professor X",
+      "Rogue",
+      "Sabretooth"
+     ],
+     "bucketTitle": "[i]X-Men[/i] Character",
+     "shorthand": "X-Men"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "116889"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Long Grain",
+      "Basmati",
+      "Bomba",
+      "Jasmine",
+      "Sticky",
+      "Aromatic",
+      "Arborio"
+     ],
+     "bucketTitle": "Type of Rice",
+     "shorthand": "Rice"
+    },
+    {
+     "answers": [
+      "Cavatelli",
+      "Elbow",
+      "Farfalle",
+      "Orzo",
+      "Rotelle",
+      "Gnocchi",
+      "Ziti",
+      "Bucatini"
+     ],
+     "bucketTitle": "Type of Pasta",
+     "shorthand": "Pasta"
+    },
+    {
+     "answers": [
+      "Babka",
+      "Brioche",
+      "Ciabatta",
+      "Focaccia",
+      "Hokkaido",
+      "Naan",
+      "Pita",
+      "Fairy"
+     ],
+     "bucketTitle": "Type of Bread",
+     "shorthand": "Bread"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117047"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "The One",
+      "The Bank Job",
+      "Crank",
+      "The Beekeeper",
+      "Mutiny",
+      "13",
+      "Snatch",
+      "The Transporter",
+      "Meg 2: The Trench"
+     ],
+     "bucketTitle": "Jason Statham Movie",
+     "shorthand": "Statham Movie"
+    },
+    {
+     "answers": [
+      "November 9",
+      "Slammed",
+      "Point of Retreat",
+      "Ugly Love",
+      "It Ends With Us",
+      "Heart Bones",
+      "This Girl",
+      "Finding Cinderella",
+      "Reminders of Him"
+     ],
+     "bucketTitle": "Colleen Hoover Romance Novel",
+     "shorthand": "Hoover Romance Novel"
+    },
+    {
+     "answers": [
+      "Rock Bottom",
+      "The Clash of Triton",
+      "The Fish Bowl",
+      "Making Waves",
+      "Shell Games",
+      "The Clam Whisperer",
+      "Party Pooper Pants",
+      "Sailor Mouth",
+      "Plankton’s Army",
+      "Sing a Song of Patrick"
+     ],
+     "bucketTitle": "[i]SpongeBob SquarePants[/i] Episode",
+     "shorthand": "SpongeBob Episode"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117052"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "The Metamorphosis",
+      "Ulysses",
+      "Jane Eyre",
+      "Middlemarch",
+      "Invisible Man",
+      "Cat’s Cradle",
+      "Gulliver’s Travels",
+      "Things Fall Apart",
+      "Oliver Twist",
+      "Jubilee"
+     ],
+     "bucketTitle": "Classic Novel",
+     "shorthand": "Novel"
+    },
+    {
+     "answers": [
+      "Water Lilies",
+      "Starry Night",
+      "The Child’s Bath",
+      "Nighthawks",
+      "The Two Fridas",
+      "Woman with a Hat",
+      "The Persistence of Memory",
+      "Girl with a Pearl Earring"
+     ],
+     "bucketTitle": "Classic Painting",
+     "shorthand": "Painting"
+    },
+    {
+     "answers": [
+      "Four Seasons",
+      "Ring Cycle",
+      "Rhapsody in Blue",
+      "The Blue Danube",
+      "Für Elise",
+      "Boléro",
+      "Messiah",
+      "Aida"
+     ],
+     "bucketTitle": "Classic Composition",
+     "shorthand": "Music"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "117081"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Halogen",
+      "Infrared",
+      "Fluorescent",
+      "Incandescent",
+      "LED",
+      "Black",
+      "Edison",
+      "Globe"
+     ],
+     "bucketTitle": "LIGHT Bulb Type",
+     "shorthand": "LIGHTS!"
+    },
+    {
+     "answers": [
+      "Canon",
+      "Sony",
+      "Nikon",
+      "GoPro",
+      "Sigma",
+      "Olympus",
+      "Leica",
+      "Kodak",
+      "Pentax",
+      "Panasonic"
+     ],
+     "bucketTitle": "CAMERA Maker",
+     "shorthand": "CAMERA!"
+    },
+    {
+     "answers": [
+      "Elysium",
+      "Dunkirk",
+      "Spectre",
+      "Looper",
+      "Upgrade",
+      "Sicario",
+      "Gravity",
+      "Drive",
+      "Oblivion",
+      "Fury"
+     ],
+     "bucketTitle": "ACTION Movie of the 2010s",
+     "shorthand": "2010s ACTION!"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117089"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "King Charlemagne",
+      "Richard the Lionheart",
+      "King Herod",
+      "Queen Victoria",
+      "William the Conqueror",
+      "The Virgin Queen",
+      "King Louis XIV",
+      "The Sailor King"
+     ],
+     "bucketTitle": "Real Royalty",
+     "shorthand": "Real Royalty"
+    },
+    {
+     "answers": [
+      "King Joffrey Baratheon",
+      "Prince Caspian",
+      "Princess Mia Thermopolis",
+      "Princess Ozma",
+      "Prince Lír",
+      "The Little Prince",
+      "The Paper Bag Princess",
+      "King Lear"
+     ],
+     "bucketTitle": "Fictional Literary Royalty",
+     "shorthand": "Fictional Ruler"
+    },
+    {
+     "answers": [
+      "King Kunta",
+      "Mississippi Queen",
+      "Killer Queen",
+      "King of Anything",
+      "Two Princes",
+      "Dancing Queen",
+      "Trap Queen",
+      "Pineapple Princess"
+     ],
+     "bucketTitle": "Ruler Of The Charts (Billboard Hot 100)",
+     "shorthand": "Billboard Ruler"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117090"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Court of Hearts",
+      "Caterpillar’s Woods",
+      "March Hare’s House",
+      "Mock Turtle",
+      "Rabbit-Hole",
+      "Dormouse",
+      "Gryphon",
+      "Bill the Lizard"
+     ],
+     "bucketTitle": "In Alice’s Wonderland",
+     "shorthand": "Alice’s Wonderland"
+    },
+    {
+     "answers": [
+      "Skull Rock",
+      "Mermaid Lagoon",
+      "The Jolly Roger",
+      "Hangman’s Tree",
+      "Crocodile Creek",
+      "Pirate Cove",
+      "The Lost Boys",
+      "Tiger Lily"
+     ],
+     "bucketTitle": "In Peter Pan’s Neverland",
+     "shorthand": "Peter Pan’s Neverland"
+    },
+    {
+     "answers": [
+      "Frontierland",
+      "The Haunted Mansion",
+      "The Dapper Dans",
+      "Autopia",
+      "Fantasyland",
+      "Pluto",
+      "Main Street, U.S.A.",
+      "Adventureland",
+      "Big Thunder Mountain Railroad",
+      "Bayou Country"
+     ],
+     "bucketTitle": "In Disneyland Park",
+     "shorthand": "Disneyland Park"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117092"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Spyro",
+      "Toothless",
+      "Smaug",
+      "Falkor",
+      "Mushu",
+      "Haku",
+      "Syrax",
+      "Shenron",
+      "Elliott",
+      "Puff"
+     ],
+     "bucketTitle": "Dragon in Pop Culture",
+     "shorthand": "Dragon"
+    },
+    {
+     "answers": [
+      "Odin",
+      "Frigg",
+      "Sif",
+      "Tyr",
+      "Heimdall",
+      "Bragi",
+      "Freyja",
+      "Balder"
+     ],
+     "bucketTitle": "Norse God",
+     "shorthand": "Norse God"
+    },
+    {
+     "answers": [
+      "Dram",
+      "Pound",
+      "Dinar",
+      "Ruble",
+      "Riyal",
+      "Quetzal",
+      "Rupee",
+      "Forint",
+      "Franc",
+      "Lira"
+     ],
+     "bucketTitle": "Real Currency",
+     "shorthand": "Currency"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "117095"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Touchstone",
+      "TriStar",
+      "Neon",
+      "Thunder Road",
+      "New Line",
+      "New Regency",
+      "Paramount",
+      "Warner Bros."
+     ],
+     "bucketTitle": "Film Production Company",
+     "shorthand": "Film Company"
+    },
+    {
+     "answers": [
+      "Little Big Town",
+      "Old Dominion",
+      "Rascal Flatts",
+      "Florida Georgia Line",
+      "Midland",
+      "Sugarland",
+      "Lonestar",
+      "The Wreckers"
+     ],
+     "bucketTitle": "Country Music Group",
+     "shorthand": "Country Group"
+    },
+    {
+     "answers": [
+      "Forza Horizon",
+      "Dirt Rally",
+      "Burnout Paradise",
+      "Pacific Drive",
+      "Midnight Club",
+      "Trailmakers",
+      "Gran Turismo",
+      "Redout"
+     ],
+     "bucketTitle": "Racing Video Game",
+     "shorthand": "Racing Game"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117323"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Black Forest",
+      "Red Velvet",
+      "Pineapple Upside-Down",
+      "Olive Oil",
+      "Lady Baltimore",
+      "Carrot",
+      "Pound",
+      "Swiss Roll"
+     ],
+     "bucketTitle": "Traditional Cake",
+     "shorthand": "Cake"
+    },
+    {
+     "answers": [
+      "Pecan",
+      "Key Lime",
+      "Bean",
+      "Lemon Meringue",
+      "Mince",
+      "Pot",
+      "Pork",
+      "Humble"
+     ],
+     "bucketTitle": "Traditional Pie",
+     "shorthand": "Pie"
+    },
+    {
+     "answers": [
+      "Apple",
+      "Chess",
+      "Chocolate",
+      "Cherry",
+      "Peanut Butter",
+      "Banana",
+      "Blueberry",
+      "Cherry"
+     ],
+     "bucketTitle": "Both",
+     "shorthand": "Both"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Easy",
+   "hasBothBucket": true,
+   "host": "CEREBRIEL",
+   "id": "117345"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Peacock",
+      "Drone",
+      "Tiercel",
+      "Gander",
+      "Gelding",
+      "Drake",
+      "Stallion",
+      "Buck"
+     ],
+     "bucketTitle": "Male Animal",
+     "shorthand": "Male"
+    },
+    {
+     "answers": [
+      "Sow",
+      "Jenny",
+      "Hembra",
+      "Mare",
+      "Cow",
+      "Falcon",
+      "Pen",
+      "Filly"
+     ],
+     "bucketTitle": "Female Animal",
+     "shorthand": "Female"
+    },
+    {
+     "answers": [
+      "Yoke",
+      "Mischief",
+      "Leap",
+      "Skein",
+      "Drove",
+      "Clowder",
+      "Flock",
+      "Flutter"
+     ],
+     "bucketTitle": "Group of Animals",
+     "shorthand": "Group"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117347",
+   "x": false
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Budget",
+      "Enterprise",
+      "Dollar",
+      "Thrifty",
+      "Sixt",
+      "National",
+      "Payless",
+      "Hertz"
+     ],
+     "bucketTitle": "Car Rental Company",
+     "shorthand": "Car Rental"
+    },
+    {
+     "answers": [
+      "Fortune",
+      "Inc.",
+      "Entrepreneur",
+      "Fast Company",
+      "Money",
+      "Barron’s",
+      "Bloomberg",
+      "Forbes"
+     ],
+     "bucketTitle": "Business Magazine",
+     "shorthand": "Biz Mag"
+    },
+    {
+     "answers": [
+      "Payday",
+      "100 Grand",
+      "Mars",
+      "Fast Break",
+      "5th Avenue",
+      "Aero",
+      "Zagnut",
+      "Clark"
+     ],
+     "bucketTitle": "Candy Bar",
+     "shorthand": "Candy"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "117382",
+   "starterContent": false
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Gibson",
+      "Jackson",
+      "Martin",
+      "Fender",
+      "Ibanez",
+      "Taylor",
+      "Guild",
+      "Suhr"
+     ],
+     "bucketTitle": "Guitar Maker",
+     "shorthand": "Guitar Maker"
+    },
+    {
+     "answers": [
+      "Roman",
+      "Logan",
+      "Kendall",
+      "Shiv",
+      "Greg",
+      "Connor",
+      "Rava",
+      "Iverson"
+     ],
+     "bucketTitle": "[i]Succession[/i] Character",
+     "shorthand": "Succession Character"
+    },
+    {
+     "answers": [
+      "Fences",
+      "Uncle Vanya",
+      "Henry V",
+      "Hamlet",
+      "Pygmalion",
+      "Antigone",
+      "Bug",
+      "Amadeus"
+     ],
+     "bucketTitle": "Stage Play",
+     "shorthand": "Stage Play"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "117651"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "{{BLANK}} Samaritan",
+      "{{BLANK}} & Plenty",
+      "{{BLANK}} Vibrations",
+      "Wicked: For {{BLANK}}",
+      "All well and {{BLANK}}",
+      "{{BLANK}} Burger"
+     ],
+     "bucketTitle": "Good",
+     "shorthand": "Good"
+    },
+    {
+     "answers": [
+      "{{BLANK}} Romance",
+      "Breaking {{BLANK}}",
+      "{{BLANK}} Bunny",
+      "My {{BLANK}}!",
+      "{{BLANK}} News Bears",
+      "{{BLANK}} Santa"
+     ],
+     "bucketTitle": "Bad",
+     "shorthand": "Bad"
+    },
+    {
+     "answers": [
+      "{{BLANK}} Duckling",
+      "Coyote {{BLANK}}",
+      "{{BLANK}} Betty",
+      "{{BLANK}} Christmas sweater",
+      "Pug {{BLANK}}",
+      "{{BLANK}} truth"
+     ],
+     "bucketTitle": "Ugly",
+     "shorthand": "Ugly"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "117678"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Bugonia",
+      "La La Land",
+      "Poor Things",
+      "Battle of the Sexes",
+      "Superbad",
+      "Zombieland",
+      "Kinds of Kindness",
+      "Easy A"
+     ],
+     "bucketTitle": "Stars Emma Stone",
+     "shorthand": "Emma Stone"
+    },
+    {
+     "answers": [
+      "Talk Radio",
+      "Wall Street",
+      "Any Given Sunday",
+      "U Turn",
+      "Natural Born Killers",
+      "Nixon",
+      "Heaven & Earth",
+      "Platoon"
+     ],
+     "bucketTitle": "Directed By Oliver Stone",
+     "shorthand": "Oliver Stone"
+    },
+    {
+     "answers": [
+      "Sweet Virginia",
+      "Paint It Black",
+      "Start Me Up",
+      "Miss You",
+      "Wild Horses",
+      "Gimme Shelter",
+      "She’s a Rainbow",
+      "Beast of Burden"
+     ],
+     "bucketTitle": "By The Rolling Stones",
+     "shorthand": "Rolling Stones"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117851"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Key & Peele",
+      "Abbott & Costello",
+      "Kenan & Kel",
+      "Abbi & Ilana",
+      "Laverne & Shirley",
+      "Tim & Eric",
+      "French & Saunders"
+     ],
+     "bucketTitle": "Human Comedic Duo",
+     "shorthand": "Human Duo"
+    },
+    {
+     "answers": [
+      "Tom & Jerry",
+      "Chip & Dale",
+      "Itchy & Scratchy",
+      "Timon & Pumbaa",
+      "Phineas & Ferb",
+      "Ren & Stimpy",
+      "Pinky & The Brain",
+      "Gnomeo & Juliet"
+     ],
+     "bucketTitle": "Animated Pair",
+     "shorthand": "Animated Pair"
+    },
+    {
+     "answers": [
+      "Give & Get",
+      "Tall & Short",
+      "Win & Lose",
+      "Push & Pull",
+      "Quiet & Noisy",
+      "Opaque & Clear",
+      "Sweet & Sour"
+     ],
+     "bucketTitle": "Opposites",
+     "shorthand": "Opposites"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "117884"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "The Starry Night",
+      "Almond Blossom",
+      "The Night Cafe",
+      "Sunflowers",
+      "At Eternity’s Gate",
+      "Barn and Farmhouse"
+     ],
+     "bucketTitle": "Van Gogh Painting",
+     "shorthand": "Van Gogh"
+    },
+    {
+     "answers": [
+      "Sovereignty",
+      "Country House",
+      "American Pharoah",
+      "Animal Kingdom",
+      "Justify",
+      "California Chrome",
+      "Spectacular Bid",
+      "Seattle Slew",
+      "Secretariat"
+     ],
+     "bucketTitle": "Kentucky Derby Winner",
+     "shorthand": "Horse"
+    },
+    {
+     "answers": [
+      "Top Chef",
+      "Southern Charm",
+      "Below Deck",
+      "Summer House",
+      "Southern Hospitality",
+      "The Valley",
+      "Vanderpump Rules"
+     ],
+     "bucketTitle": "Bravo TV Show",
+     "shorthand": "Bravo Show"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "118086"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Creamed Corn",
+      "Whispering Peach",
+      "Lemon Tonic",
+      "Acid Lime",
+      "Dewy Mulch",
+      "Duffel Bag",
+      "Blue Curacao",
+      "Sparkling Cosmo"
+     ],
+     "bucketTitle": "Pantone Paint Color",
+     "shorthand": "Pantone Color"
+    },
+    {
+     "answers": [
+      "Pure",
+      "Cherry Lime",
+      "Pastèque",
+      "Beach Plum",
+      "Mojito",
+      "Blackberry Cucumber",
+      "Razz-Cranberry"
+     ],
+     "bucketTitle": "LaCroix Sparkling Water Flavor",
+     "shorthand": "LaCroix Flavor"
+    },
+    {
+     "answers": [
+      "Strawberry",
+      "Shepherd's Purse",
+      "Rosemary",
+      "Autumn Crocus",
+      "Okra",
+      "Bell Pepper",
+      "Tiger Aloe"
+     ],
+     "bucketTitle": "Garden Plant",
+     "shorthand": "Garden Plant"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "118237"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Hutch",
+      "Davenport",
+      "Chifforobe",
+      "Hassock",
+      "Pew",
+      "Credenza",
+      "Chiffonier",
+      "Ottoman",
+      "Commode",
+      "Carrel"
+     ],
+     "bucketTitle": "Furniture",
+     "shorthand": "Furniture"
+    },
+    {
+     "answers": [
+      "Arroyo",
+      "Plateau",
+      "Continental shelf",
+      "Basin",
+      "Shoal",
+      "Bayou",
+      "Gulf",
+      "Mesa",
+      "Strait",
+      "Crest"
+     ],
+     "bucketTitle": "Geographic Feature",
+     "shorthand": "Geography"
+    },
+    {
+     "answers": [
+      "Blanche",
+      "Sous vide",
+      "Spatchcock",
+      "Braise",
+      "Marinade",
+      "Chiffonade",
+      "Julienne",
+      "Cure",
+      "Flambe",
+      "Sear"
+     ],
+     "bucketTitle": "Culinary Technique",
+     "shorthand": "Cooking"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "118238"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Mary Poppins",
+      "The Muppets Take Manhattan",
+      "Ratatouille",
+      "The Princess Diaries",
+      "Kiki’s Delivery Service",
+      "PAW Patrol: The Movie",
+      "Chicken Run",
+      "Luck"
+     ],
+     "bucketTitle": "Rated G",
+     "shorthand": "Rated G"
+    },
+    {
+     "answers": [
+      "Jaws",
+      "Grease",
+      "E.T.: The Extra-Terrestrial",
+      "A Minecraft Movie",
+      "KPop Demon Hunters",
+      "A Dog’s Journey",
+      "Home Alone",
+      "Wicked",
+      "Jumanji"
+     ],
+     "bucketTitle": "Rated PG",
+     "shorthand": "Rated PG"
+    },
+    {
+     "answers": [
+      "Disclosure Day",
+      "Mrs. Doubtfire",
+      "The Martian",
+      "Doctor Strange",
+      "Men in Black",
+      "La La Land",
+      "The Adam Project",
+      "Barbie",
+      "Inception"
+     ],
+     "bucketTitle": "Rated PG-13",
+     "shorthand": "Rated PG-13"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "118239"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Jiggle Jiggle",
+      "The Smeeze",
+      "The Woah",
+      "Toosie Slide",
+      "Supalonely",
+      "Emergency Budots",
+      "Pikki Pikki"
+     ],
+     "bucketTitle": "Viral TikTok Dance",
+     "shorthand": "TikTok Dance"
+    },
+    {
+     "answers": [
+      "Dropsy",
+      "The Croup",
+      "Furuncle",
+      "Milk Leg",
+      "La Grippe",
+      "Scrofula"
+     ],
+     "bucketTitle": "Old-Timey Medical Term",
+     "shorthand": "Old Medical Term"
+    },
+    {
+     "answers": [
+      "Bippo-No-Bungus",
+      "The Duck-Dog",
+      "Sneetches",
+      "The Jibboo",
+      "The Yeps",
+      "The Fuddnuddlers",
+      "Glotz",
+      "Skrink",
+      "The Glunk"
+     ],
+     "bucketTitle": "Dr. Seuss Character",
+     "shorthand": "Dr. Seuss"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "118270"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "John Belushi",
+      "Darrell Hammond",
+      "Veronika Slowikowska",
+      "Gilbert Gottfried",
+      "Tim Meadows",
+      "Rachel Dratch",
+      "Gilda Radner",
+      "Jan Hooks"
+     ],
+     "bucketTitle": "[i]Saturday Night Live[/i] Cast Member",
+     "shorthand": "SNL Cast"
+    },
+    {
+     "answers": [
+      "Steve Martin",
+      "Jim Carrey",
+      "Melissa McCarthy",
+      "John Goodman",
+      "Scarlett Johansson",
+      "Issa Rae",
+      "Charlie Sheen",
+      "Colman Domingo",
+      "Betty White"
+     ],
+     "bucketTitle": "[i]Saturday Night Live[/i] Host",
+     "shorthand": "SNL Host"
+    },
+    {
+     "answers": [
+      "Julia Louis-Dreyfus",
+      "Tina Fey",
+      "Chris Farley",
+      "Ben Stiller",
+      "Kate McKinnon",
+      "Sarah Silverman",
+      "Adam Sandler",
+      "Eddie Murphy",
+      "Norm Macdonald"
+     ],
+     "bucketTitle": "Both",
+     "shorthand": "Both"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Medium",
+   "hasBothBucket": true,
+   "host": "QUIZTAR",
+   "id": "118296"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "The Tortoise & the Hare",
+      "The Ant & the Grasshopper",
+      "The Lion & the Mouse",
+      "The Goose & the Golden Egg",
+      "The Two Pots",
+      "The Peacock",
+      "The Quack Toad"
+     ],
+     "bucketTitle": "Aesop’s Fable",
+     "shorthand": "Fable"
+    },
+    {
+     "answers": [
+      "Frog & Toad Are Friends",
+      "The Very Hungry Caterpillar",
+      "The Cat in the Hat",
+      "Goodnight Moon",
+      "Harold & the Purple Crayon",
+      "The Giving Tree",
+      "The Velveteen Rabbit",
+      "Make Way for Ducklings"
+     ],
+     "bucketTitle": "Children’s Book",
+     "shorthand": "Book"
+    },
+    {
+     "answers": [
+      "Bull in a China Shop",
+      "Can of Worms",
+      "The Elephant in the Room",
+      "Fish in the Sea",
+      "Cold Turkey",
+      "The Cat’s Meow",
+      "The Pick of the Litter"
+     ],
+     "bucketTitle": "Idiom",
+     "shorthand": "Idiom"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "118415"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Bob Dylan",
+      "Chuck Berry",
+      "Joni Mitchell",
+      "Paul Simon",
+      "Carole King",
+      "Brian Wilson",
+      "Leonard Cohen",
+      "Elvis Costello"
+     ],
+     "bucketTitle": "Songwriter",
+     "shorthand": "Songwriter"
+    },
+    {
+     "answers": [
+      "Jim Davis",
+      "Charles M. Schulz",
+      "Bill Watterson",
+      "Gary Larson",
+      "Aaron McGruder",
+      "Garry Trudeau",
+      "Scott Adams",
+      "Cathy Guisewite",
+      "Alison Bechdel"
+     ],
+     "bucketTitle": "Comic Strip Writer",
+     "shorthand": "Comic Writer"
+    },
+    {
+     "answers": [
+      "George Bernard Shaw",
+      "Tracy Letts",
+      "Lorraine Hansberry",
+      "Tom Stoppard",
+      "Tennessee Williams",
+      "Harold Pinter",
+      "David Mamet",
+      "August Wilson",
+      "Wendy Wasserstein"
+     ],
+     "bucketTitle": "Playwright",
+     "shorthand": "Playwright"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "118526"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Bogey",
+      "Nine iron",
+      "Play through",
+      "Slope rating",
+      "The Masters",
+      "Dormie",
+      "Nineteenth hole",
+      "Alternate shot"
+     ],
+     "bucketTitle": "Pro Golf Term",
+     "shorthand": "Golf"
+    },
+    {
+     "answers": [
+      "Wimbledon",
+      "Doubles",
+      "Serve and volley",
+      "Fault",
+      "Clay",
+      "Challenger Tour",
+      "Seeding",
+      "Unforced error"
+     ],
+     "bucketTitle": "Pro Tennis Term",
+     "shorthand": "Tennis"
+    },
+    {
+     "answers": [
+      "Major",
+      "U.S. Open",
+      "Lob",
+      "Backswing",
+      "Pace",
+      "Grand Slam",
+      "Yips",
+      "Ace"
+     ],
+     "bucketTitle": "Both",
+     "shorthand": "Both"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": true,
+   "host": "QUIZTAR",
+   "id": "118881"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Diamondback",
+      "Sturgeon",
+      "Sloth",
+      "Palomino",
+      "Springtail",
+      "Beluga",
+      "Condor",
+      "Vietnamese Potbelly"
+     ],
+     "bucketTitle": "Animal",
+     "shorthand": "Animal"
+    },
+    {
+     "answers": [
+      "Bamboo Shoot",
+      "Endive",
+      "Ginger",
+      "Tomatillo",
+      "Ube",
+      "Watercress",
+      "Yam",
+      "Daikon"
+     ],
+     "bucketTitle": "Vegetable",
+     "shorthand": "Vegetable"
+    },
+    {
+     "answers": [
+      "Quartz",
+      "Topaz",
+      "Pyrite",
+      "Feldspar",
+      "Mica",
+      "Calcite",
+      "Amphibole",
+      "Talc"
+     ],
+     "bucketTitle": "Mineral",
+     "shorthand": "Mineral"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "118887"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "John Falstaff",
+      "Othello",
+      "Iago",
+      "Puck",
+      "Desdemona",
+      "Macduff",
+      "Mercutio",
+      "Goneril"
+     ],
+     "bucketTitle": "Character From Shakespeare",
+     "shorthand": "Shakespeare"
+    },
+    {
+     "answers": [
+      "Scrooge",
+      "Fagin",
+      "Oliver Twist",
+      "Edwin Drood",
+      "Pip",
+      "Miss Havisham",
+      "David Copperfield",
+      "Artful Dodger"
+     ],
+     "bucketTitle": "Character From Dickens",
+     "shorthand": "Dickens"
+    },
+    {
+     "answers": [
+      "Guile",
+      "Ryu",
+      "Zangief",
+      "M. Bison",
+      "Cammy",
+      "Dhalsim",
+      "Edmond Honda",
+      "Sagat"
+     ],
+     "bucketTitle": "Character From [i]Street Fighter 6[/i]",
+     "shorthand": "Street Fighter 6"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "118920"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "NBA legend Larry B.",
+      "Singer-songwriter Sheryl C.",
+      "Skateboarder Tony H.",
+      "Family Ties’ Michael J. F.",
+      "Golf legend T. Woods",
+      "Barbie’s Ryan G.",
+      "Nurse Florence N.",
+      "Law & Order’s Dick W.",
+      "NSYNC’s Lance B."
+     ],
+     "bucketTitle": "Famous Animal Name",
+     "shorthand": "Animal Name"
+    },
+    {
+     "answers": [
+      "R & B legend Barry W.",
+      "Snowboarder Shaun W.",
+      "Bridesmaids’ R. Byrne",
+      "Wheel of Fortune’s Vanna W.",
+      "Stranger Things’ Millie Bobby B.",
+      "Dirty Dancing’s Jennifer G.",
+      "Soul legend Al G.",
+      "Jay-Z daughter B. Ivy Carter",
+      "Friday singer Rebecca B."
+     ],
+     "bucketTitle": "Famous Colorful Name",
+     "shorthand": "Colorful Name"
+    },
+    {
+     "answers": [
+      "NBA star Steph C.",
+      "Condoleezza R.",
+      "Boxer S. Ray Leonard",
+      "Singer-songwriter Fiona A.",
+      "Mad Men’s Jon H.",
+      "Footloose’s Kevin B.",
+      "Captain Marvel’s B. Larson",
+      "Uncle Buck’s John C.",
+      "Monster’s Ball’s Halle B.",
+      "Game of Throne’s Sean B."
+     ],
+     "bucketTitle": "Famous Food Name",
+     "shorthand": "Food Name"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "119019"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Toyota Camry",
+      "Honda Civic",
+      "Nissan Sentra",
+      "Kia Forte",
+      "Tesla Model 3",
+      "Hyundai Elantra",
+      "Chevrolet Malibu",
+      "Volkswagen Jetta"
+     ],
+     "bucketTitle": "Sedan",
+     "shorthand": "Sedan"
+    },
+    {
+     "answers": [
+      "Toyota RAV4",
+      "Chevrolet Equinox",
+      "Chevrolet Trax",
+      "Hyundai Tucson",
+      "Jeep Grand Cherokee",
+      "Ford Explorer",
+      "Subaru Crosstrek",
+      "Jeep Wrangler"
+     ],
+     "bucketTitle": "SUV",
+     "shorthand": "SUV"
+    },
+    {
+     "answers": [
+      "Ford F-150",
+      "Chevrolet Silverado",
+      "GMC Sierra",
+      "Toyota Tacoma",
+      "Ford Maverick",
+      "Dodge Ram 1500",
+      "Toyota Tundra",
+      "Ford Ranger"
+     ],
+     "bucketTitle": "Truck",
+     "shorthand": "Truck"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "119223"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Enola Gay",
+      "Spirit of St. Louis",
+      "Spitfire",
+      "Marine One",
+      "Hindenburg",
+      "Concorde",
+      "T-47 Snowspeeder"
+     ],
+     "bucketTitle": "Famous Aircraft",
+     "shorthand": "Aircraft"
+    },
+    {
+     "answers": [
+      "Beagle",
+      "Santa María",
+      "Ever Given",
+      "Mayflower",
+      "Titanic",
+      "Lusitania",
+      "Queen Anne’s Revenge",
+      "Edmund Fitzgerald",
+      "Pequod",
+      "Nautilus"
+     ],
+     "bucketTitle": "Famous Ship",
+     "shorthand": "Ship"
+    },
+    {
+     "answers": [
+      "DeLorean",
+      "Model T",
+      "Herbie the Love Bug",
+      "Lightning McQueen",
+      "The Mystery Machine",
+      "Chitty Chitty Bang Bang",
+      "Ecto-1"
+     ],
+     "bucketTitle": "Famous Car",
+     "shorthand": "Car"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "119254"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Detroit’s NHL team",
+      "Hermes’ sandals",
+      "Praying mantis",
+      "Pegasus",
+      "Condor",
+      "Glider",
+      "Beetle",
+      "Icarus"
+     ],
+     "bucketTitle": "Has Wings",
+     "shorthand": "Has Wings"
+    },
+    {
+     "answers": [
+      "Tree frog",
+      "Fin whale",
+      "Antelope squirrel",
+      "Mouse",
+      "Elphaba from Wicked",
+      "Lizzo",
+      "Usher",
+      "Streisand"
+     ],
+     "bucketTitle": "Sings",
+     "shorthand": "Sings"
+    },
+    {
+     "answers": [
+      "Angels",
+      "Glinda from Wizard of Oz",
+      "Cicada",
+      "Mockingbird",
+      "Baltimore oriole",
+      "Warbler",
+      "Cuckoo",
+      "Katydid"
+     ],
+     "bucketTitle": "Both",
+     "shorthand": "Both"
+    }
+   ],
+   "difficulty": "Easy",
+   "hasBothBucket": true,
+   "host": "QUIZTAR",
+   "id": "119261"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "XE",
+      "FE",
+      "RA",
+      "HG",
+      "ZR",
+      "AU",
+      "NE",
+      "PB"
+     ],
+     "bucketTitle": "Chemical Element",
+     "shorthand": "Chemical Element"
+    },
+    {
+     "answers": [
+      "IE",
+      "EG",
+      "JD",
+      "RX",
+      "VS",
+      "CV",
+      "PS",
+      "ET AL",
+      "IBID"
+     ],
+     "bucketTitle": "Latin Abbreviation",
+     "shorthand": "Latin Abbrev."
+    },
+    {
+     "answers": [
+      "JK",
+      "IG",
+      "BC",
+      "TY",
+      "KK",
+      "B4",
+      "TMI",
+      "SO",
+      "BRB",
+      "NOOB",
+      "TLDR"
+     ],
+     "bucketTitle": "Texting Shorthand",
+     "shorthand": "Text Shorthand"
+    }
+   ],
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "119575"
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Powerslide",
+      "Backside Bigspin",
+      "Christ Air",
+      "Roastbeef Grab",
+      "Bean Plant",
+      "Rock ‘n’ Roll",
+      "Caveman",
+      "Pressure Flip"
+     ],
+     "bucketTitle": "Skateboard Trick",
+     "shorthand": "Trick"
+    },
+    {
+     "answers": [
+      "Coachella",
+      "Bonnaroo",
+      "Lollapalooza",
+      "Electric Forest",
+      "Glastonbury",
+      "Burning Man",
+      "Fuji Rock",
+      "Governor’s Ball",
+      "Isle of Wight",
+      "Big Ears"
+     ],
+     "bucketTitle": "Music Festival",
+     "shorthand": "Music Fest"
+    },
+    {
+     "answers": [
+      "Fizzle",
+      "Toot",
+      "Bottom Burp",
+      "Foist",
+      "One Cheek Sneak",
+      "Cut the Cheese",
+      "Shoot a Bunny",
+      "Silent But Deadly"
+     ],
+     "bucketTitle": "Euphemism For Farts",
+     "shorthand": "Farts"
+    }
+   ],
+   "difficulty": "Medium",
+   "hasBothBucket": false,
+   "host": "QUIZTAR",
+   "id": "119665",
+   "x": true
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
+      "Steven Yeun & Ali Wong",
+      "B. Cranston & G. Esposito",
+      "B. Cumberbatch & A. Scott",
+      "I. McKellen & P. Stewart",
+      "M. B. Jordan & J. Majors",
+      "Daisy Ridley & Adam Driver",
+      "Gal Gadot & Kristen Wiig",
+      "Lena Headey & Natalie Dormer"
+     ],
+     "bucketTitle": "Played Enemies",
+     "shorthand": "Played Enemies"
+    },
+    {
+     "answers": [
+      "C. Cox & D. Schwimmer",
+      "Lisa Bonet & Tempestt Bledsoe",
+      "Ray Romano & Brad Garrett",
+      "S. Doherty & A. Milano",
+      "S. Doherty & J. Priestley",
+      "C. Boseman & L. Wright",
+      "Kristen Bell & Idina Menzel",
+      "Mark Hamill & Carrie Fisher"
+     ],
+     "bucketTitle": "Played Siblings",
+     "shorthand": "Played Siblings"
+    },
+    {
+     "answers": [
+      "Bea Arthur & Estelle Getty",
+      "Jamie L. Curtis & Lindsay Lohan",
+      "Harrison Ford & Sean Connery",
+      "Al Pacino & Marlon Brando",
+      "T. Ellis Ross & Y. Shahidi",
+      "Mandy Moore & Sterling K. Brown"
+     ],
+     "bucketTitle": "Played Parent & Child",
+     "shorthand": "Played Parent & Child"
+    }
+   ],
+   "countrySpecific": true,
+   "difficulty": "Hard",
+   "hasBothBucket": false,
+   "host": "CEREBRIEL",
+   "id": "119707",
+   "x": false
+  },
+  {
+   "buckets": [
+    {
+     "answers": [
       "Nebbiolo",
       "Primitivo",
       "Barbera",
@@ -1261,9 +3094,8 @@
     },
     {
      "answers": [
-      "Fantastic",
-      "Peanut",
       "Clean",
+      "Peanut",
       "Rogers",
       "Robot",
       "T",
@@ -3398,7 +5230,6 @@
     {
      "answers": [
       "Eat my shorts",
-      "Live long and prosper",
       "The tribe has spoken",
       "Bazinga!",
       "How [i]you[/i] doin’?",
@@ -6882,7 +8713,6 @@
       "Third Engineer",
       "Wiper",
       "Coxswain",
-      "Gunner",
       "Caulker"
      ],
      "bucketTitle": "On a Ship",
@@ -7169,7 +8999,7 @@
     {
      "answers": [
       "The Incredible Hulk",
-      "Spongebob Squarepants",
+      "Tarzan",
       "Crash Bandicoot",
       "Venus de Milo",
       "Mickey Mouse",

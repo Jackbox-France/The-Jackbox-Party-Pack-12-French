@@ -1,6 +1,151 @@
 {
  "content": [
   {
+   "id": "116816",
+   "starter": "A challenge many people have tried to conquer."
+  },
+  {
+   "id": "116817",
+   "starter": "That thing that’s green and fictional."
+  },
+  {
+   "id": "116821",
+   "starter": "That thing that’s shiny and very, very cool."
+  },
+  {
+   "id": "116826",
+   "starter": "That one colorful thing everyone loves!"
+  },
+  {
+   "id": "116898",
+   "starter": "That one thing that’s famously confusing."
+  },
+  {
+   "id": "116905",
+   "starter": "That very fragile thing you see every day."
+  },
+  {
+   "id": "117148",
+   "starter": "That dangerous thing you only see in movies."
+  },
+  {
+   "id": "117155",
+   "starter": "That thing that’s small, and there’s often a million of ‘em."
+  },
+  {
+   "id": "117260",
+   "starter": "That thing that moves and also breaks a lot."
+  },
+  {
+   "id": "117553",
+   "starter": "The thing they covered in school that you KIND OF remember."
+  },
+  {
+   "id": "117554",
+   "starter": "That thing old friends will talk about at the end of the night."
+  },
+  {
+   "id": "117559",
+   "starter": "That thing that's in the sky that gives you comfort."
+  },
+  {
+   "id": "117562",
+   "starter": "The breakable thing that’s kinda fun to fix."
+  },
+  {
+   "id": "117577",
+   "starter": "That thing that’s old-fashioned, buuuut it’s coming back!"
+  },
+  {
+   "id": "117680",
+   "starter": "That thing that's kinda embarrassing, but easy to hide."
+  },
+  {
+   "id": "117685",
+   "starter": "That one crowded place that’s also expensive."
+  },
+  {
+   "id": "117694",
+   "starter": "That one thing that’s small and fictional."
+  },
+  {
+   "id": "117706",
+   "starter": "That thing of yours that you'd be happy to give to a friend."
+  },
+  {
+   "id": "117737",
+   "starter": "That thing that’s expensive, and also HIDEOUS."
+  },
+  {
+   "countrySpecific": true,
+   "id": "117740",
+   "starter": "That one place your school ALWAYS takes a field trip to."
+  },
+  {
+   "id": "117744",
+   "starter": "That everyday thing you have to open to use."
+  },
+  {
+   "id": "117764",
+   "starter": "That one big thing that grows with time."
+  },
+  {
+   "id": "117834",
+   "starter": "That one wet thing that's outside the house."
+  },
+  {
+   "id": "117836",
+   "starter": "That one thing that happens every springtime-ish."
+  },
+  {
+   "id": "117837",
+   "starter": "That one thing that's red and super annoying."
+  },
+  {
+   "id": "117941",
+   "starter": "That thing you see in a big city, but not in the suburbs."
+  },
+  {
+   "id": "117962",
+   "starter": "That thing that, if you see it outside your window, that means it is an indoor day."
+  },
+  {
+   "id": "117992",
+   "starter": "That thing some people do casually, but other people get trophies for."
+  },
+  {
+   "id": "117994",
+   "starter": "That one thing that is light and typically comes in stacks."
+  },
+  {
+   "id": "118010",
+   "starter": "That thing that CAN float, but really shouldn't get wet."
+  },
+  {
+   "id": "118019",
+   "starter": "That thing that gets easily blown about by the wind."
+  },
+  {
+   "id": "118025",
+   "starter": "That thing you’d have to try REALLY hard to destroy."
+  },
+  {
+   "id": "118656",
+   "starter": "That thing that people tend to take a lot of pictures of."
+  },
+  {
+   "id": "118721",
+   "starter": "That thing you check on often to see if it changed."
+  },
+  {
+   "id": "118770",
+   "starter": "That thing you see and immediately want to go in, or up, it."
+  },
+  {
+   "id": "118863",
+   "starter": "That person who HAS to be photographed."
+  },
+  {
    "id": "116811",
    "starter": "That place you get to go to if you do all your homework."
   },
@@ -147,7 +292,7 @@
   },
   {
    "id": "117569",
-   "starter": "That thing that is cold, and and is very fun."
+   "starter": "That thing that is cold, and is very fun."
   },
   {
    "id": "117683",

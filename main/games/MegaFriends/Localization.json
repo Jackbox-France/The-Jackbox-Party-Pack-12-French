@@ -173,7 +173,10 @@
       "CREDITS_LYRICS_47": "So if any of you’se wanna take the reigns",
       "CREDITS_LYRICS_48": "come to my kingdom and play some games",
       "CREDITS_LYRICS_49": "Sync with your buddies and perhaps you shall",
-      "CREDITS_LYRICS_50": "Become the next great MegaPal!"
+      "CREDITS_LYRICS_50": "Become the next great MegaPal!",
+      "TD_LIKED_WORDS_ALLOWED": "You may like five words.",
+      "TD_LIKED_WORDS_LEFT": "You have {{LIKE_NUMBER}} words left to like.",
+      "TD_WORD_UNLIKED": "You have unliked a word."
     },
     "priority": 4,
     "id": "115713"

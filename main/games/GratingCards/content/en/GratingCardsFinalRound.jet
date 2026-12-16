@@ -160,21 +160,6 @@
   {
    "decoys": [
     {
-     "punchlineDecoy": "much like butter",
-     "setupDecoy": "it’s not butter"
-    },
-    {
-     "punchlineDecoy": "crazy",
-     "setupDecoy": "I’m entombed in this object"
-    }
-   ],
-   "id": "119525",
-   "prompt": "Wow, I can’t believe {{BLANK}}!",
-   "punchline": "That’s so"
-  },
-  {
-   "decoys": [
-    {
      "punchlineDecoy": "be born rich",
      "setupDecoy": "life"
     },

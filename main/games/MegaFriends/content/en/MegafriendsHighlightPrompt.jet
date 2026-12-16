@@ -429,7 +429,7 @@
    "category": "MEGAPALS",
    "familiarity": "FRIENDS",
    "id": "119635",
-   "prompt": "These two are running mates! Their campaign promise: everybody gets {{BLANK}}!"
+   "prompt": "These two are running mates! Their campaign promise: Everybody gets {{BLANK}}!"
   },
   {
    "category": "MEGAPALS",
@@ -829,7 +829,7 @@
    "category": "SOLO-MEGAPAL",
    "familiarity": "STRANGERS",
    "id": "120005",
-   "prompt": "How would our friend finish this phrase: “Slow! {{BLANK}} Crossing”"
+   "prompt": "How would our friend finish this phrase? “Slow! {{BLANK}} Crossing!”"
   },
   {
    "category": "SOLO",
@@ -914,7 +914,7 @@
    "category": "SOLO",
    "familiarity": "FRIENDS",
    "id": "120086",
-   "prompt": "Sleepover time! What late night activity is our friend here planning for us?"
+   "prompt": "Sleepover time! What late-night activity is our friend here planning for us?"
   },
   {
    "category": "SOLO",
