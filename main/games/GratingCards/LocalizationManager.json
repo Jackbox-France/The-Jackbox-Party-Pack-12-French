@@ -8,6 +8,8 @@
       "es": "Castellano",
       "es-XL": "Español",
       "pt-BR": "Português brasileiro",
+      "PAUSE_CLOSE": "Fermer",
+      "PAUSE_SELECT": "Sélectionner",
       "BACK": "Retour",
       "SETTINGS_TITLE": "Paramètres",
       "AUDIO_VIDEO_CATEGORY": "Audio/Vidéo",
@@ -78,6 +80,7 @@
       "DISCONNECTED_MENU_TITLE": "DÉCONNECTÉ(E)",
       "DISCONNECTED_MENU_RESTART": "Retourner au menu du jeu",
       "DISCONNECTED_MENU_BACK_TO_PACK": "Retourner au pack",
+      "DISCONNECTED_MENU_BACK_TO_START": "Retourner au début",
       "DISCONNECTED_MENU_EXIT_TO_DESKTOP": "Quitter",
       "DISCONNECTED_TITLE": "DÉCONNECTÉ(E)",
       "DISCONNECTED_ROOM_LOST_TITLE": "SALLE EXPIRÉE",
@@ -88,11 +91,11 @@
       "AUDIO_MIX_SURROUND": "Surround",
       "AUDIO_MIX_STEREO": "Stéréo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "Choisissez de lire l'audio en surround, stéréo ou mono.",
+      "AUDIO_MIX_DESCRIPTION": "Le paramètre de mixage audio permet de choisir entre l’audio au format surround, stéréo ou mono.",
       "TO_START": "Démarrer la partie",
       "TO_CANCEL": "Annuler"
     },
     "priority": 3,
-    "id": "115709"
+    "id": "120465"
   }
 }

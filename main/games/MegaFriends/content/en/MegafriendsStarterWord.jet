@@ -2,6 +2,92 @@
  "content": [
   {
    "category": "FILL-IN-BLANK",
+   "id": "117164",
+   "text": "Phobia of {{BLANK}}",
+   "x": true
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117235",
+   "text": "Around the {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117239",
+   "text": "The Three {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117242",
+   "text": "A {{BLANK}} Membership"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118147",
+   "text": "{{BLANK}} Dream"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118151",
+   "text": "Surprise {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118152",
+   "text": "The Big {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118298",
+   "text": "Save the {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118327",
+   "text": "It's {{BLANK}} Time!"
+  },
+  {
+   "category": "SMALL-STARTER",
+   "id": "118338",
+   "text": "What’s that thing under your bed?"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118355",
+   "text": "The {{BLANK}} Line"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118635",
+   "text": "The {{BLANK}} Effect"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118678",
+   "text": "A {{BLANK}} Song"
+  },
+  {
+   "category": "SMALL-STARTER",
+   "id": "118829",
+   "text": "What’s that thing you once had to give a presentation on in school?"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118856",
+   "text": "Silly {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118857",
+   "text": "Hot {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118858",
+   "text": "{{BLANK}} Fight"
+  },
+  {
+   "category": "FILL-IN-BLANK",
    "id": "117163",
    "text": "Mount {{BLANK}}"
   },

@@ -309,7 +309,26 @@
         "PAS GENE",
         "GEEEEENE"
       ],
-      "NUMBER_IN_AUDIENCE": "%s dans le public"
+      "NUMBER_IN_AUDIENCE": "%s dans le public",
+      "PROMPT_CATEGORY_ANCIENT_EGYPT": "Égypte antique",
+      "PROMPT_CATEGORY_ANIMAL_COSTUMES": "Costumes d'animaux",
+      "PROMPT_CATEGORY_BOOM_ROASTED": "BOOM Grillé",
+      "PROMPT_CATEGORY_CONTEST_WINNER": "Vainqueur du concours",
+      "PROMPT_CATEGORY_CRIME": "Crime",
+      "PROMPT_CATEGORY_DINNER_PARTY": "Soirée dîner",
+      "PROMPT_CATEGORY_FAIRY_TALES": "Contes de fées",
+      "PROMPT_CATEGORY_HORSE_NEWS": "Actualités équestres",
+      "PROMPT_CATEGORY_I'M_TRAPPED_IN_THIS_CARD!": "JE SUIS BLOQUÉ DANS CETTE CARTE !",
+      "PROMPT_CATEGORY_JOIN_OUR_CULT": "Rejoignez notre secte",
+      "PROMPT_CATEGORY_LAST_WILL_&_TESTAMENT": "Dernières volontés et testament",
+      "PROMPT_CATEGORY_MAGIC": "Magie",
+      "PROMPT_CATEGORY_PIRATES": "Pirates",
+      "PROMPT_CATEGORY_SHOWBIZ": "Showbiz",
+      "PROMPT_CATEGORY_SUMMER": "Été",
+      "PROMPT_CATEGORY_THE_CIRCUS": "Le Cirque",
+      "PROMPT_CATEGORY_THE_DEVIL": "Le Diable",
+      "PROMPT_CATEGORY_THE_WILD_WEST": "Le Far West",
+      "PROMPT_CATEGORY_YOUR_FORTUNE": "Votre fortune"
     },
     "priority": 4,
     "id": "115712"
